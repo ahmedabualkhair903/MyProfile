@@ -15,8 +15,8 @@ type Project = {
   image: string;
   technologies: string[];
   href: string;
-  live: string;
-  github: string;
+  live?: string;
+  github?: string;
   tint: Tint;
 };
 
@@ -44,6 +44,24 @@ const projects: Project[] = [
   },
   {
     number: "02",
+    title: "EDUCENTER 2",
+    category: "EDUCATION PLATFORM",
+    description:
+      "An Arabic-first educational platform landing page that presents the learning experience, highlights key platform benefits and guides visitors to explore or get started.",
+    year: "2026",
+    image: "/projects/educenter2.png",
+    technologies: [
+      "Next.js",
+      "Arabic RTL",
+      "Responsive UI",
+    ],
+    href: "/projects/educenter2",
+    live: "https://educenter2-sage.vercel.app/",
+    github: "https://github.com/ahmedabualkhair903/Educenter2",
+    tint: "cyan",
+  },
+  {
+    number: "03",
     title: "LUXORA",
     category: "E-COMMERCE",
     description:
@@ -62,7 +80,7 @@ const projects: Project[] = [
     tint: "cyan",
   },
   {
-    number: "03",
+    number: "04",
     title: "VELORA",
     category: "ADMIN DASHBOARD",
     description:
@@ -80,7 +98,7 @@ const projects: Project[] = [
     tint: "fuchsia",
   },
   {
-    number: "04",
+    number: "05",
     title: "NEXASTORE",
     category: "WEB APPLICATION",
     description:
@@ -102,7 +120,7 @@ const projects: Project[] = [
     tint: "violet",
   },
   {
-    number: "05",
+    number: "06",
     title: "CLINIC SYSTEM",
     category: "CLINIC MANAGEMENT",
     description:
@@ -451,37 +469,41 @@ function ProjectCard({
                 </Link>
               </Magnetic>
 
-              <Magnetic strength={0.18}>
-                <a
-                  href={project.live}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={`group/live flex items-center gap-4 rounded-full border border-white/10 px-6 py-3 text-[10px] uppercase tracking-[0.16em] text-white/60 transition-all duration-300 hover:-translate-y-0.5 ${tintStyles[project.tint].pillHover}`}
-                  aria-label={`Visit ${project.title} website`}
-                >
-                  <span>Visit site</span>
+              {project.live && (
+                <Magnetic strength={0.18}>
+                  <a
+                    href={project.live}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`group/live flex items-center gap-4 rounded-full border border-white/10 px-6 py-3 text-[10px] uppercase tracking-[0.16em] text-white/60 transition-all duration-300 hover:-translate-y-0.5 ${tintStyles[project.tint].pillHover}`}
+                    aria-label={`Visit ${project.title} website`}
+                  >
+                    <span>Visit site</span>
 
-                  <span className="text-base transition-transform duration-300 group-hover/live:translate-x-1 group-hover/live:-translate-y-0.5">
-                    ↗
-                  </span>
-                </a>
-              </Magnetic>
+                    <span className="text-base transition-transform duration-300 group-hover/live:translate-x-1 group-hover/live:-translate-y-0.5">
+                      ↗
+                    </span>
+                  </a>
+                </Magnetic>
+              )}
 
-              <Magnetic strength={0.18}>
-                <a
-                  href={project.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={`group/github flex items-center gap-4 rounded-full border border-white/10 px-6 py-3 text-[10px] uppercase tracking-[0.16em] text-white/60 transition-all duration-300 hover:-translate-y-0.5 ${tintStyles[project.tint].pillHover}`}
-                  aria-label={`View ${project.title} on GitHub`}
-                >
-                  <span>GitHub</span>
+              {project.github && (
+                <Magnetic strength={0.18}>
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`group/github flex items-center gap-4 rounded-full border border-white/10 px-6 py-3 text-[10px] uppercase tracking-[0.16em] text-white/60 transition-all duration-300 hover:-translate-y-0.5 ${tintStyles[project.tint].pillHover}`}
+                    aria-label={`View ${project.title} on GitHub`}
+                  >
+                    <span>GitHub</span>
 
-                  <span className="text-base transition-transform duration-300 group-hover/github:translate-x-1 group-hover/github:-translate-y-0.5">
-                    ↗
-                  </span>
-                </a>
-              </Magnetic>
+                    <span className="text-base transition-transform duration-300 group-hover/github:translate-x-1 group-hover/github:-translate-y-0.5">
+                      ↗
+                    </span>
+                  </a>
+                </Magnetic>
+              )}
             </div>
           </div>
         </div>

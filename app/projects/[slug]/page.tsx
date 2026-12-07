@@ -20,8 +20,8 @@ type Project = {
   features: string[];
   role: string;
   status: string;
-  live: string;
-  github: string;
+  live?: string;
+  github?: string;
   tint: Tint;
 };
 
@@ -110,9 +110,40 @@ const projects: Record<string, Project> = {
     tint: "violet",
   },
 
+  educenter2: {
+    slug: "educenter2",
+    number: "02",
+    title: "EDUCENTER 2",
+    category: "EDUCATION PLATFORM",
+    year: "2026",
+    description:
+      "An Arabic-first educational platform landing page that introduces the learning experience, highlights the platform's benefits and makes it easy for visitors to explore or get started.",
+    overview:
+      "EduCenter 2 presents an educational platform through a clear Arabic RTL experience. Its homepage combines platform navigation, a focused introduction, classroom imagery and learning-center metrics to help students, teachers and centers understand the service at a glance.",
+    image: "/projects/educenter2.png",
+    technologies: [
+      "Next.js",
+      "Arabic RTL",
+      "Responsive UI",
+    ],
+    features: [
+      "Arabic right-to-left interface",
+      "Education-focused landing page",
+      "Platform, features and contact navigation",
+      "Sign-in and get-started calls to action",
+      "Learning-center and student metrics",
+      "Classroom-focused visual presentation",
+    ],
+    role: "Frontend Development",
+    status: "Completed",
+    live: "https://educenter2-sage.vercel.app/",
+    github: "https://github.com/ahmedabualkhair903/Educenter2",
+    tint: "cyan",
+  },
+
   luxora: {
     slug: "luxora",
-    number: "02",
+    number: "03",
     title: "LUXORA",
     category: "E-COMMERCE",
     year: "2026",
@@ -147,7 +178,7 @@ const projects: Record<string, Project> = {
 
   velora: {
     slug: "velora",
-    number: "03",
+    number: "04",
     title: "VELORA",
     category: "ADMIN DASHBOARD",
     year: "2026",
@@ -180,7 +211,7 @@ const projects: Record<string, Project> = {
 
   nexastore: {
     slug: "nexastore",
-    number: "04",
+    number: "05",
     title: "NEXASTORE",
     category: "WEB APPLICATION",
     year: "2025",
@@ -216,7 +247,7 @@ const projects: Record<string, Project> = {
 
   clinic: {
     slug: "clinic",
-    number: "05",
+    number: "06",
     title: "CLINIC SYSTEM",
     category: "CLINIC MANAGEMENT",
     year: "2026",
@@ -253,6 +284,7 @@ const projects: Record<string, Project> = {
 
 const defaultProjectOrder = [
   "educenter",
+  "educenter2",
   "luxora",
   "velora",
   "nexastore",
@@ -432,35 +464,39 @@ export default function ProjectCaseStudyPage() {
             </p>
 
             <div className="mt-12 flex flex-wrap gap-4">
-              <Magnetic strength={0.18}>
-                <a
-                  href={project.live}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={`group flex items-center gap-4 rounded-full px-7 py-4 text-[10px] uppercase tracking-[0.16em] text-white transition-transform duration-300 hover:-translate-y-0.5 ${t.cta} ${t.ctaShadow}`}
-                >
-                  <span>Visit Website</span>
+              {project.live && (
+                <Magnetic strength={0.18}>
+                  <a
+                    href={project.live}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`group flex items-center gap-4 rounded-full px-7 py-4 text-[10px] uppercase tracking-[0.16em] text-white transition-transform duration-300 hover:-translate-y-0.5 ${t.cta} ${t.ctaShadow}`}
+                  >
+                    <span>Visit Website</span>
 
-                  <span className="transition-transform duration-300 group-hover:translate-x-1">
-                    ↗
-                  </span>
-                </a>
-              </Magnetic>
+                    <span className="transition-transform duration-300 group-hover:translate-x-1">
+                      ↗
+                    </span>
+                  </a>
+                </Magnetic>
+              )}
 
-              <Magnetic strength={0.18}>
-                <a
-                  href={project.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={`group flex items-center gap-4 rounded-full border border-white/10 px-7 py-4 text-[10px] uppercase tracking-[0.16em] text-white/60 transition-all duration-300 hover:-translate-y-0.5 ${t.pillHover}`}
-                >
-                  <span>View on GitHub</span>
+              {project.github && (
+                <Magnetic strength={0.18}>
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`group flex items-center gap-4 rounded-full border border-white/10 px-7 py-4 text-[10px] uppercase tracking-[0.16em] text-white/60 transition-all duration-300 hover:-translate-y-0.5 ${t.pillHover}`}
+                  >
+                    <span>View on GitHub</span>
 
-                  <span className="transition-transform duration-300 group-hover:translate-x-1">
-                    ↗
-                  </span>
-                </a>
-              </Magnetic>
+                    <span className="transition-transform duration-300 group-hover:translate-x-1">
+                      ↗
+                    </span>
+                  </a>
+                </Magnetic>
+              )}
             </div>
           </motion.div>
         </div>
