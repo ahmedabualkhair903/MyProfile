@@ -141,6 +141,26 @@ const projects: Project[] = [
       "https://github.com/ahmedabualkhair903/clinic-system",
     tint: "cyan",
   },
+  {
+    number: "07",
+    title: "LUNEX",
+    category: "E-COMMERCE PLATFORM",
+    description:
+      "A feature-rich frontend e-commerce platform with multilingual shopping, product discovery, customer reviews, cart and wishlist experiences, currency switching and a smart shopping assistant.",
+    year: "2026",
+    image: "/projects/LUNEX.png",
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Redux Toolkit",
+      "CSS Modules",
+    ],
+    href: "/projects/lunex",
+    live: "https://lunex-eight.vercel.app/",
+    github: "https://github.com/ahmedabualkhair903/LUNEX",
+    tint: "violet",
+  },
 ];
 
 const tintStyles: Record<
