@@ -280,6 +280,41 @@ const projects: Record<string, Project> = {
     github: "https://github.com/ahmedabualkhair903/clinic-system",
     tint: "cyan",
   },
+
+  lunex: {
+    slug: "lunex",
+    number: "07",
+    title: "LUNEX",
+    category: "E-COMMERCE PLATFORM",
+    year: "2026",
+    description:
+      "A feature-rich frontend e-commerce platform designed to deliver a complete, multilingual shopping experience with smart product discovery and helpful shopping tools.",
+    overview:
+      "LUNEX is a frontend-only e-commerce experience built with Next.js, React and TypeScript. It brings product browsing, product details, cart and wishlist management, customer ratings and reviews, smart search, checkout interfaces and a smart shopping assistant together in one responsive storefront. The interface supports nine languages and lets shoppers switch between USD and EGP.",
+    image: "/projects/LUNEX.png",
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Redux Toolkit",
+      "CSS Modules",
+    ],
+    features: [
+      "Multilingual interface with nine supported languages",
+      "USD and EGP currency switching",
+      "Product catalog and detailed product pages",
+      "Shopping cart and wishlist management",
+      "Customer ratings and product reviews",
+      "Smart product search and discovery",
+      "Smart shopping assistant",
+      "Checkout experience and admin dashboard interface",
+    ],
+    role: "Frontend Development",
+    status: "Completed",
+    live: "https://lunex-eight.vercel.app/",
+    github: "https://github.com/ahmedabualkhair903/LUNEX",
+    tint: "violet",
+  },
 };
 
 const defaultProjectOrder = [
@@ -289,6 +324,7 @@ const defaultProjectOrder = [
   "velora",
   "nexastore",
   "clinic",
+  "lunex",
 ];
 
 export default function ProjectCaseStudyPage() {
