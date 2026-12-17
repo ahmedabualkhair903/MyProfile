@@ -24,7 +24,7 @@ type Tint = "violet" | "cyan" | "fuchsia";
 
 const projects: Project[] = [
   {
-    number: "07",
+    number: "01",
     title: "LUNEX",
     category: "E-COMMERCE PLATFORM",
     description:
@@ -42,9 +42,9 @@ const projects: Project[] = [
     live: "https://lunex-eight.vercel.app/",
     github: "https://github.com/ahmedabualkhair903/LUNEX",
     tint: "violet",
-  },,
+  },
   {
-    number: "01",
+    number: "02",
     title: "EDUCENTER",
     category: "EDUCATION MANAGEMENT",
     description:
@@ -63,7 +63,7 @@ const projects: Project[] = [
     tint: "violet",
   },
   {
-    number: "02",
+    number: "03",
     title: "EDUCENTER 2",
     category: "EDUCATION PLATFORM",
     description:
@@ -81,7 +81,7 @@ const projects: Project[] = [
     tint: "cyan",
   },
   {
-    number: "03",
+    number: "04",
     title: "LUXORA",
     category: "E-COMMERCE",
     description:
@@ -100,7 +100,7 @@ const projects: Project[] = [
     tint: "cyan",
   },
   {
-    number: "04",
+    number: "05",
     title: "VELORA",
     category: "ADMIN DASHBOARD",
     description:
@@ -118,7 +118,7 @@ const projects: Project[] = [
     tint: "fuchsia",
   },
   {
-    number: "05",
+    number: "06",
     title: "NEXASTORE",
     category: "WEB APPLICATION",
     description:
@@ -140,7 +140,7 @@ const projects: Project[] = [
     tint: "violet",
   },
   {
-    number: "06",
+    number: "07",
     title: "CLINIC SYSTEM",
     category: "CLINIC MANAGEMENT",
     description:
