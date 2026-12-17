@@ -318,13 +318,13 @@ const projects: Record<string, Project> = {
 };
 
 const defaultProjectOrder = [
+  "lunex",
   "educenter",
   "educenter2",
   "luxora",
   "velora",
   "nexastore",
   "clinic",
-  "lunex",
 ];
 
 export default function ProjectCaseStudyPage() {
